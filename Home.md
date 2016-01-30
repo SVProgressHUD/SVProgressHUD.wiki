@@ -15,3 +15,20 @@
 ## Version 2.0-beta5
 * Fixed: HUD not showing on root view controller in `viewDidLoad` and `viewWillAppear` #536
 * Fixed: When showing with `nil` image, layout wrong size #548
+
+## Version 2.0-beta4
+* Fixed: Notification typo #545
+* Fixed: Remove duplicate declarations
+
+## Version 2.0-beta3
+* Fixed: Cocoapods bundle problem #542
+
+## Version 2.0-beta2
+* Fixed: Dismiss duration 0.15 maybe lead to a bug #529
+* Fixed: Don't apply blur for custom style #508
+* Fixed: No supported interface orientation in real time #490
+
+## Version 2.0-beta
+* New: Support for tvOS 
+* New: UIAppearance support
+* Fixed: Many things ... 
