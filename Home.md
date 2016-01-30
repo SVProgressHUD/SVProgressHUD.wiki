@@ -31,4 +31,5 @@
 ## Version 2.0-beta
 * New: Support for tvOS 
 * New: UIAppearance support
+* New: Moved Repo to an own organisation
 * Fixed: Many things ... 
